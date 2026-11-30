@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple HTML5 Template</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            background-image: url("img/image13.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.8rem;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .logo-icon {
+            color: #f39c12;
+            font-size: 1.2rem;
+        }
+
+        .contact-info {
+            display: flex;
+            gap: 30px;
+            color: #ccc;
+        }
+
+        .info-block span {
+            display: block;
+            font-size: 0.7rem;
+            color: #fcfafa;
+        }
+
+        .call-btn {
+            border: 1px solid #ffffff;
+            background: transparent;
+            color: #ffffff;
+            padding: 8px 18px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.75rem;
+            transition: all 0.3s ease;
+        }
+
+        .call-btn:hover {
+            background-color: #ffffff;
+            color: #1a1a1a;
+        }
+
+        .features-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+                        url('https://unsplash.com') no-repeat center center/cover;
+            padding: 30px 5%;
+            text-align: center;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .section-title {
+            color: #ffffff;
+            font-size: 5rem;
+            font-weight: 500;
+            margin-bottom: 50px;
+        }
+
+        .card-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: #ffffff;
+            border-radius: 4px;
+            overflow: hidden;
+            width: 320px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .card-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .card-text {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        .card-btn {
+            align-self: flex-start;
+            border: 1px solid #3498db;
+            background: transparent;
+            color: #3498db;
+            padding: 8px 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: auto;
+            transition: all 0.3s ease;
+        }
+
+        .card-btn:hover {
+            background-color: #3498db;
+            color: #ffffff;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+                text-align: center;
+            }
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <span class="logo-icon">🛠️</span>
+            <span>Simple HTML5 Template</span>
+        </div>
+        <div class="contact-info">
+            <div class="info-block">
+                MON - SAT: 7:00 - 18:00
+                <span>SUNDAY: CLOSED</span>
+            </div>
+            <div class="info-block">
+                +1-000-0000000
+            </div>
+        </div>
+        <button class="call-btn">Call Now</button>
+    </header>
+
+
+    <section class="features-section">
+        <h1 class="section-title">Our Advantages</h1>
+        
+        <div class="card-container">
+
+            <div class="card">
+                <img class="card-image" src="img/image11.jpg" alt="Best Masters">
+                <div class="card-content">
+                    <h3 class="card-title">Best Masters</h3>
+                    <p class="card-text">We actively choose sufficient means to make our business market stable and reliable and provide you a fine result.</p>
+                    <button class="card-btn">Read More</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="card-image" src="img/worker_img.jpg" alt="Modern Tool">
+                <div class="card-content">
+                    <h3 class="card-title">Modern Tool</h3>
+                    <p class="card-text">Our main task is to assist administration systems, as we proceed to dynamic handling with the problems that arise.</p>
+                    <button class="card-btn">Read More</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img class="card-image" src="img/image12.jpg" alt="Your Design">
+                <div class="card-content">
+                    <h3 class="card-title">Your Design</h3>
+                    <p class="card-text">Find a item for your following orders. Our purpose is to advise your members from the point you start here.</p>
+                    <button class="card-btn">Read More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
