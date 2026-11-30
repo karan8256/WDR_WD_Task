@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travel Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff;
+            color: #444;
+        }
+
+       
+        .navbar {
+            width: 1200px;
+            height: 60px;
+            background-color: #f1f7fa;
+        }
+
+        .nav-container {
+            width: 1000px;
+            height: 50px;
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar a {
+            color: #111;
+            text-decoration: none;
+            font-size: 25px;
+            padding: 5px;
+        }
+
+        .navbar a:hover {
+            color: #20b9b4;
+        }
+
+        .container {
+            width: 1200px;
+            margin: auto;
+        }
+
+        .travel-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+
+            padding-top: 15px;
+        }
+
+        
+        .travel-intro h2 {
+            font-size: 30px;
+            font-weight: normal;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .travel-intro p {
+            font-size: 15px;
+            color: #999;
+            line-height: 1.5;
+            margin-bottom: 12px;
+        }
+
+        .travel-btn {
+            background-color: #26bcb6;
+            color: white;
+            border: none;
+
+            padding: 7px 10px;
+            font-size: 20px;
+            cursor: pointer;
+            white-space: nowrap;
+        }
+
+       
+        .travel-card img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .travel-card h3 {
+            font-size: 15px;
+            font-weight: normal;
+            margin-top: 10px;
+            margin-bottom: 5px;
+        }
+
+        .travel-card p {
+            font-size: 13px;
+            color: #aaa;
+            line-height: 1.5;
+            margin-bottom: 6px;
+        }
+
+        .travel-card a {
+            color: #24aaa5;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        
+        .blog-section {
+            margin-top: 38px;
+            text-align: center;
+        }
+
+        .blog-section h2 {
+            font-size: 30px;
+            font-weight: normal;
+            margin-bottom: 8px;
+        }
+
+        .blog-description {
+            font-size: 10px;
+            color: #aaa;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        
+        .blog-card img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .blog-card h3 {
+            font-size: 15px;
+            font-weight: normal;
+            margin-top: 10px;
+        }
+
+        
+        @media (width: 600px) {
+
+            .nav-container {
+                padding: 0 5px;
+            }
+
+            .navbar a {
+                font-size: 11px;
+                padding: 3px;
+            }
+
+            .container {
+                width: 84%;
+            }
+
+            .travel-section {
+                gap: 10px;
+            }
+
+            .travel-card img {
+                height: 75px;
+            }
+
+            .blog-card img {
+                height: 75px;
+            }
+        }
+
+        @media (width: 350px) {
+
+            .navbar a {
+                font-size: 9px;
+            }
+
+            .travel-section {
+                gap: 6px;
+            }
+
+            .travel-intro h2 {
+                font-size: 10px;
+            }
+
+            .travel-btn {
+                font-size: 5px;
+                padding: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#">HOME</a>
+            <a href="#">About US</a>
+            <a href="#">Services</a>
+            <a href="#">FAQ</a>
+            <a href="#">Tours</a>
+            <a href="#">Our Team</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="travel-section">
+
+            <div class="travel-intro">
+                <h2>We offer different ways to travel</h2>
+
+                <p>
+                    Click any text to edit its style.
+                    Select text to insert a link.
+                    Click the blue icon in the right
+                    corner to change the background,
+                    title and change the block background.
+                </p>
+
+                <button class="travel-btn">
+                    Corporate HTML templates
+                </button>
+            </div>
+
+            <div class="travel-card">
+                <img
+                    src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=500&q=80"
+                    alt="Travel by air">
+
+                <h3>Travel by air</h3>
+
+                <p>
+                    Lorem ipsum dolor sit amet,
+                    consectetur adipisicing elit.
+                    Ab cupiditate est eveniet.
+                </p>
+
+                <a href="#">Read More →</a>
+            </div>
+
+            <div class="travel-card">
+                <img
+                    src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=500&q=80"
+                    alt="Travel by train">
+
+                <h3>Travel by train</h3>
+
+                <p>
+                    Lorem ipsum dolor sit amet,
+                    consectetur adipisicing elit.
+                    Ab cupiditate est eveniet.
+                </p>
+
+                <a href="#">Read More →</a>
+            </div>
+
+        </section>
+
+        <section class="blog-section">
+
+            <h2>Read Our Blog</h2>
+
+            <p class="blog-description">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Officia officiis possimus<br>
+                tempore veniam hic qui corrupti explicabo ab error totam.
+            </p>
+
+            <div class="blog-grid">
+
+               
+                <div class="blog-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=500&q=80"
+                        alt="Mediterranean sea">
+
+                    <h3>Mediterranean sea</h3>
+                </div>
+
+               
+                <div class="blog-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=500&q=80"
+                        alt="Mountain landscape">
+
+                    <h3>Lorem Ipsum</h3>
+                </div>
+
+                
+                <div class="blog-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=500&q=80"
+                        alt="African Savannah">
+
+                    <h3>African Savannah</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
